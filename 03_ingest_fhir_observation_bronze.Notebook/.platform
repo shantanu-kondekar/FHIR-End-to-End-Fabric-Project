@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "03_ingest_fhir_observation_bronze",
+    "description": "Bronze notebook to ingest Observation data"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a093163e-d56c-829f-4b9b-77be750a6c48"
+  }
+}

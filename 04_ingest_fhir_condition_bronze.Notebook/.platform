@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "04_ingest_fhir_condition_bronze",
+    "description": "Bronze notebook to ingest Condition data"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "87ab8011-5a4c-b5a1-4767-3bd48dbaafed"
+  }
+}
